@@ -1,0 +1,5 @@
+{
+  "name": "InstaAudit Indonesia",
+  "description": "A tool to analyze Instagram followers and detect users who are not following back, specifically designed for Indonesian users.",
+  "requestFramePermissions": []
+}
